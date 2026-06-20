@@ -1,4 +1,6 @@
-def greet(name: str) -> str:
+def greet(name: str, lang: str = "ja") -> str:
+    if lang == "en":
+        return f"Hello, {name}!"
     return f"こんにちは、{name}さん！"
 
 
